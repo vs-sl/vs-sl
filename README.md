@@ -22,4 +22,4 @@ Python · OpenAI · Google Cloud APIs · Apify · Instantly · Docker · Render 
 
 ---
 
-[LinkedIn]([https://www.linkedin.com/in/vania-senanu/]) &nbsp;·&nbsp; avania0619@gmail.com
+[LinkedIn](https://www.linkedin.com/in/vania-senanu/) &nbsp;·&nbsp; avania0619@gmail.com
